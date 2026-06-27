@@ -1,0 +1,111 @@
+.best-collection {
+  padding-bottom: var(--space-20);
+}
+
+.best-collection .section-title::before,
+.best-collection .section-title::after {
+  border-color: #388e3c; /* Match green brackets in the reference image */
+}
+
+.collection-banner {
+  background: var(--surface-glass);
+  backdrop-filter: var(--blur-glass);
+  -webkit-backdrop-filter: var(--blur-glass);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  margin-top: var(--space-12);
+  padding: var(--space-8);
+  gap: var(--space-8);
+}
+
+@media (min-width: 1024px) {
+  .collection-banner {
+    flex-direction: row;
+    align-items: center;
+    padding: 0 var(--space-12) 0 0;
+    gap: var(--space-12);
+  }
+}
+
+.collection-img-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  min-height: 250px;
+}
+
+.collection-img {
+  width: 100%;
+  max-width: 350px;
+  object-fit: contain;
+  margin-top: -40px;
+  margin-bottom: -40px;
+  z-index: 5;
+}
+
+@media (min-width: 1024px) {
+  .collection-img {
+    margin-top: -60px;
+    margin-bottom: -60px;
+    margin-left: -40px;
+    max-width: 500px;
+  }
+}
+
+.collection-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-6) 0;
+}
+
+.collection-content h3 {
+  font-size: 24px;
+  margin-bottom: var(--space-4);
+  line-height: 1.3;
+}
+
+.collection-content p {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: var(--space-4);
+  line-height: 1.6;
+}
+
+.collection-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: var(--space-6);
+}
+
+.carousel-controls {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.collection-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: var(--space-16);
+}
+
+.collection-pagination .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background-color: rgba(255, 255, 255, 0.4);
+  transition: var(--transition-smooth);
+  cursor: pointer;
+}
+
+.collection-pagination .dot.active {
+  width: 20px;
+  background-color: var(--text-primary);
+}

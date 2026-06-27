@@ -1,0 +1,126 @@
+.trendy-plants {
+  padding-bottom: var(--space-20);
+}
+
+.trendy-cards-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-30); /* Increased gap because images stick out */
+  margin-top: var(--space-20);
+}
+
+.trendy-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  min-height: 250px;
+  background: var(--surface-glass);
+  backdrop-filter: var(--blur-glass);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-lg);
+}
+
+@media (min-width: 768px) {
+  .trendy-card {
+    flex-direction: row;
+    min-height: 300px;
+  }
+  
+  .trendy-card.reverse {
+    flex-direction: row-reverse;
+  }
+}
+
+.trendy-img-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  min-height: 250px;
+}
+
+/* Image breaks out of bounds slightly for 3D effect */
+.trendy-img {
+  width: 90%;
+  max-width: 400px;
+  object-fit: contain;
+  margin-top: -80px;
+  margin-bottom: -40px;
+  z-index: 5;
+}
+
+@media (min-width: 768px) {
+  .trendy-img {
+    position: absolute;
+    width: 90%;
+    max-width: 500px;
+    margin: 0;
+    top: 42%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+}
+
+.trendy-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: var(--space-8);
+  z-index: 10;
+}
+
+@media (min-width: 768px) {
+  .trendy-card:not(.reverse) .trendy-info {
+    padding-left: 0;
+  }
+  
+  .trendy-card.reverse .trendy-info {
+    padding-right: 0;
+  }
+}
+
+.trendy-info h3 {
+  margin-bottom: var(--space-2);
+  font-size: 22px;
+}
+
+.trendy-info p {
+  font-size: 14px;
+  margin-bottom: var(--space-6);
+  max-width: 95%;
+  line-height: 1.5;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+  display: block;
+  margin-bottom: var(--space-4);
+}
+
+.card-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.icon-btn-border {
+  background: transparent;
+  border: 1px solid var(--border-glass-hover);
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px; /* Slightly rounded square */
+  transition: var(--transition-smooth);
+}
+
+.icon-btn-border:hover {
+  background: var(--surface-glass);
+}
