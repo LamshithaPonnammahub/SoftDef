@@ -1,32 +1,67 @@
-# FloraVision Website (SoftDef)
+# 🪴 FloraVision
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+FloraVision is a beautiful, modern, and responsive e-commerce landing page for an indoor plant shop. Built with **React**, **TypeScript**, and **Vite**, it features stunning aesthetics using glassmorphism, dynamic layouts, and smooth CSS transitions.
 
-Currently, two official plugins are available:
+## 🌟 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Premium UI/UX**: Designed with a sleek dark mode, vibrant green accents, and frosted glass (glassmorphism) effects.
+- **Fully Responsive**: Adapts seamlessly across mobile devices, tablets, and wide desktop screens.
+- **Component-Driven Architecture**: Modular React components for the Hero section, Trendy Plants, Top Selling, Reviews, and more.
+- **Modern Styling**: Uses plain, vanilla CSS with custom variables for theme consistency without the overhead of heavy styling libraries.
 
-## React Compiler
+## 🚀 Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
+Make sure you have Node.js installed on your machine.
 
-## Expanding the Oxlint configuration
+### Installation
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/LamshithaPonnammahub/SoftDef.git
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd SoftDef
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+### Running the Application
+
+To start the local development server:
+```bash
+npm run dev
+```
+Open your browser and navigate to `http://localhost:5173` to view the application.
+
+## 🛠️ Tech Stack
+
+- **Framework**: React 18
+- **Language**: TypeScript
+- **Bundler**: Vite
+- **Styling**: Vanilla CSS (Variables, Flexbox, CSS Grid)
+- **Icons**: Lucide React
+
+## 📂 Project Structure
+
+```
+src/
+├── components/          # Reusable UI components
+│   ├── Navbar.tsx       # Navigation bar
+│   ├── Hero.tsx         # Main hero section
+│   ├── TrendyPlants.tsx # Trending products
+│   ├── TopSelling.tsx   # Top selling grid
+│   ├── Reviews.tsx      # Customer testimonials
+│   ├── BestCollection.tsx # Curated collections
+│   └── Footer.tsx       # Page footer
+├── images/              # Static assets and product images
+├── App.tsx              # Root component
+└── index.css            # Global styles and design tokens
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome! Feel free to check the issues page if you want to contribute.
