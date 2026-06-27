@@ -1,8 +1,15 @@
 .footer {
-  padding-top: var(--space-30);
+  padding-top: var(--space-16);
   padding-bottom: var(--space-8);
-  margin-top: 150px !important;
+  margin-top: 100px !important;
   border-top: 1px solid var(--border-glass);
+}
+
+@media (min-width: 1024px) {
+  .footer {
+    padding-top: var(--space-30);
+    margin-top: 250px !important;
+  }
 }
 
 .footer-content {
